@@ -29,11 +29,10 @@ students and alumni. The
 
 We are based in the city of Forlì, which is about 1hr away from Bologna by regional train. 
 
-Candidates must apply directly to the PhD programme, not to me. The application 
+Candidates apply directly to the PhD programme, not to me. The application 
 period typically opens in early Spring every year. Successful students start in 
 November of the same year. See the [2026 call for 
-applications](https://phd.unibo.it/traduzione-interpretazione-interculturalita/
-en/admission) as an example.
+applications](https://phd.unibo.it/traduzione-interpretazione-interculturalita/en/admission) as an example.
 
 As part of the necessary paperwork, applicants must submit a project proposal. 
 I cannot help with that. I cannot read the proposal nor provide feedback. The 

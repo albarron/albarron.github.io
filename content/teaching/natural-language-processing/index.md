@@ -141,10 +141,10 @@ memory-efficient)
 - Lesson 18. WE 25/11/26 [Notebook](/uploads/nlp/18_dit_nlp_lstm.ipynb) LSTMs
 
 ### 11. Text generation
-- Lesson 19 ~~MO 30/11/26~~ [Ad: job corner](https://eventi.unibo.it/job-corner-campus-forli)
-- Lesson 19 ~~MO 30/11~~WE 09/12/26 [Slides](/uploads/nlp/19_dit_nlp_handout.pdf) LSTM: characters and generation
-- Lesson 19. ~~MO 30/11~~WE 09/12/26 [Notebook](/uploads/nlp/19_dit_nlp_chars.ipynb) LSTM: characters
-- Lesson 19. ~~MO 30/11~~WE 09/12/26 [Notebook](/uploads/nlp/19_dit_nlp_lstm_gen.ipynb)  LSTM: generation
+- Lesson 19 ~~MO 30/11/26 [Ad: job corner](https://eventi.unibo.it/job-corner-campus-forli)~~
+- Lesson 19 ~~MO 30/11~~ WE 09/12/26 [Slides](/uploads/nlp/19_dit_nlp_handout.pdf) LSTM: characters and generation
+- Lesson 19. ~~MO 30/11~~ WE 09/12/26 [Notebook](/uploads/nlp/19_dit_nlp_chars.ipynb) LSTM: characters
+- Lesson 19. ~~MO 30/11~~ WE 09/12/26 [Notebook](/uploads/nlp/19_dit_nlp_lstm_gen.ipynb)  LSTM: generation
 - Lesson 20. MO 14/12/26 Q&A, Closing
 
 <!-- ### - CLIC-it 2024 -->

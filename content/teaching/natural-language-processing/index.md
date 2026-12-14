@@ -145,7 +145,7 @@ memory-efficient)
 - Lesson 19 ~~MO 30/11~~ WE 09/12/26 [Slides](/uploads/nlp/19_dit_nlp_handout.pdf) LSTM: characters and generation
 - Lesson 19. ~~MO 30/11~~ WE 09/12/26 [Notebook](/uploads/nlp/19_dit_nlp_chars.ipynb) LSTM: characters
 - Lesson 19. ~~MO 30/11~~ WE 09/12/26 [Notebook](/uploads/nlp/19_dit_nlp_lstm_gen.ipynb)  LSTM: generation
-- Lesson 20. MO 14/12/26 Q&A, Closing
+- Lesson 20. MO 14/12/26 [Slides](/uploads/nlp/20_dit_nlp_handout.pdf) Q&A, Closing
 
 <!-- ### - CLIC-it 2024 -->
 <!-- - [Poster 1](/uploads/nlp25/clic24_eptic.pdf) Constructing a Multimodal, 

@@ -169,7 +169,7 @@ authors:
  # Organizational groups that you belong to (for People widget)
 ---
 
-Donatella is in her first PhD year. She holds a 
+Donatella is in her second PhD year. She holds a 
 [Fondo Sociale Europeo Plus](https://formazionelavoro.regione.emilia-romagna.it/alta-formazione-ricerca/dottorati-di-ricerca/dottorati-di-ricerca-2025-clima-e-territorio) grant from the Regione Emilia-Romagna. 
 
 

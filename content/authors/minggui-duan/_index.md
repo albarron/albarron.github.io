@@ -167,7 +167,8 @@ authors:
  # Organizational groups that you belong to (for People widget)
 ---
 
-<!-- Currently Luca is pursuing his PhD at Technische Universität Dresden. -->
+Mingui is in the second PhD year. He is working multilingual, multimodal and 
+multicultural hate speech identification.
 
 <!-- **Masters dissertation**<br/>
 Giordano, Luca (2024) [On the Automatic Multilingual Detection of Persuasion 

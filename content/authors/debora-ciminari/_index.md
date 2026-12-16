@@ -169,7 +169,8 @@ authors:
  # Organizational groups that you belong to (for People widget)
 ---
 
-Debora is in her first PhD year. She is working on (multilingua) idioms processing.
+Debora is in her second PhD year. She is working on NLP for less-resourced 
+languages.
 
 
 **Masters dissertation**

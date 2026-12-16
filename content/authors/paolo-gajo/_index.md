@@ -172,7 +172,8 @@ authors:
  # Organizational groups that you belong to (for People widget)
 ---
 
-Paolo is in the 1st year of his PhD research. 
+Paolo is in the 3rd year of his PhD research. He is currently working as a 
+Senior Researcher at [Barcelona Supercomputing Center](https://www.bsc.es).
 
 He obtained a Marco Polo grant to have an internship at Dalhousie University (Canada), under the supervision of [Hassan Sajjad](https://www.dal.ca/faculty/computerscience/faculty-staff/Hassan-Sajjad.html)
 

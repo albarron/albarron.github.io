@@ -166,6 +166,10 @@ authors:
 - marco-casavantes
  # Organizational groups that you belong to (for People widget)
 ---
+
+Marco is currently a postdoctoral researcher at Universidade de Santiago de 
+Compostela (Spain).
+
 **PhD dissertation**<br/>
 Casavantes Moreno, Marco Emanuel (2025) [A Multidimensional Analysis of Text for 
 Automated Detection of Computational Propaganda in Twitter](). Instituto 
